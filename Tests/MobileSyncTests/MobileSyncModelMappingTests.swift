@@ -14,7 +14,7 @@ final class MobileSyncModelMappingTests: XCTestCase {
         bookmarks: [
           CollectionAyahBookmark(
             collectionId: "1", bookmarkId: "9", sura: 2, ayah: 255, bookmarkLastUpdated: date(20),
-            bookmarkAddedDate: date(5))
+            bookmarkAddedDate: date(5), addedToCollectionDate: date(15))
         ]
       ),
       CollectionWithAyahBookmarks(
@@ -33,7 +33,7 @@ final class MobileSyncModelMappingTests: XCTestCase {
           bookmarks: [
             MobileSyncCollectionBookmark(
               collectionID: "1", bookmarkID: "9", sura: 2, ayah: 255, bookmarkLastUpdated: date(20),
-              bookmarkAddedDate: date(5))
+              bookmarkAddedDate: date(5), addedToCollectionDate: date(15))
           ]
         ),
         MobileSyncCollectionWithBookmarks(
