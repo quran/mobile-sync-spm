@@ -66,8 +66,7 @@ final class DataServiceIntegrationTests: XCTestCase {
     let bookmark = try await database.quranDataService.addAyahBookmarkToCollection(
       collectionID: duas.id, sura: 2, ayah: 255, timestamp: date(300))
 
-    XCTAssertEqual(bookmark.addedToCollectionDate, date(300))
-    XCTAssertEqual(bookmark.bookmarkAddedDate, date(150))
+    XCTAssertEqual(bookmark.addedDate, date(300))
   }
 
   func testHighlights() async throws {
